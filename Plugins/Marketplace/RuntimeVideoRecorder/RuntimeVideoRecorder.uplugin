@@ -1,0 +1,32 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "2.1",
+	"FriendlyName": "Runtime Video Recorder",
+	"Description": "Record .MP4 videos at runtime without game or render thread hitches",
+	"Category": "Code Plugins",
+	"CreatedBy": "Petr Leontev",
+	"CreatedByURL": "https://unrealsolutions.com",
+	"DocsURL": "https://unrealsolutions.com/docs",
+	"MarketplaceURL": "com.epicgames.launcher://ue/Fab/product/a883f9ac-b253-487b-b5ab-d612b660e41b",
+	"SupportURL": "https://discord.com/invite/pBDSCBcdgv",
+	"EngineVersion": "5.8.0",
+	"CanContainContent": true,
+	"Installed": true,
+	"Modules": [
+		{
+			"Name": "RuntimeVideoRecorder",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [
+				"Win64"
+			]
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "HardwareEncoders",
+			"Enabled": true
+		}
+	]
+}
